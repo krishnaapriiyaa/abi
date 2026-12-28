@@ -1,0 +1,335 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #faf7f0;
+  color: #292319;
+  font-family: 'Manjari', sans-serif;
+}
+
+header {
+  background: #25180f;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-family: 'Noto Serif Malayalam', serif;
+  font-size: 27px;
+  font-weight: 800;
+  color: #e9bd76;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #e9bd76;
+}
+
+.hero {
+  min-height: 490px;
+  background: linear-gradient(90deg, #25180f 40%, #51331e);
+  color: white;
+  padding: 75px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.hero h1 {
+  font-family: 'Noto Serif Malayalam', serif;
+  font-size: clamp(36px, 5vw, 60px);
+  color: #f0c982;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 2;
+  color: #e6d7c1;
+}
+
+.hero button {
+  margin-top: 25px;
+  padding: 14px 30px;
+  background: #d6a653;
+  color: #25180f;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hero-image {
+  width: 300px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 35px #0008;
+}
+
+.section {
+  padding: 65px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-family: 'Noto Serif Malayalam', serif;
+  font-size: 32px;
+  color: #684222;
+  margin-bottom: 35px;
+}
+
+.search-box {
+  display: block;
+  width: min(450px, 100%);
+  margin: 0 auto 25px;
+  padding: 15px;
+  border: 1px solid #d6c6a8;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.categories button {
+  padding: 11px 23px;
+  border: 1px solid #b58c53;
+  background: transparent;
+  border-radius: 25px;
+  cursor: pointer;
+  color: #684222;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.categories button.active,
+.categories button:hover {
+  background: #684222;
+  color: white;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.book-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px #00000010;
+  transition: .3s;
+}
+
+.book-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px #00000020;
+}
+
+.book-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.book-info {
+  padding: 17px;
+}
+
+.book-info h3 {
+  font-family: 'Noto Serif Malayalam', serif;
+  font-size: 20px;
+  color: #684222;
+  margin-bottom: 10px;
+}
+
+.book-info p {
+  color: #777;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.details-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 11px;
+  background: #684222;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.details-btn:hover {
+  background: #a06a32;
+}
+
+.authors {
+  background: #eee5d5;
+}
+
+.author-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.author-card {
+  text-align: center;
+  background: white;
+  padding: 25px 15px;
+  border-radius: 10px;
+}
+
+.author-card h3 {
+  font-family: 'Noto Serif Malayalam', serif;
+  color: #684222;
+  margin-bottom: 10px;
+}
+
+.author-card p {
+  color: #777;
+}
+
+.quote {
+  text-align: center;
+  padding: 70px 15%;
+  background: #25180f;
+  color: #e9bd76;
+}
+
+.quote h2 {
+  font-family: 'Noto Serif Malayalam', serif;
+  font-size: 28px;
+  line-height: 2;
+}
+
+.quote p {
+  margin-top: 15px;
+  color: #e4d2b5;
+}
+
+footer {
+  text-align: center;
+  background: #170e08;
+  color: white;
+  padding: 30px;
+}
+
+footer p {
+  margin-top: 10px;
+  color: #c7b69b;
+}
+
+#modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #000b;
+  z-index: 200;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal-content {
+  background: #faf7f0;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 480px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.modal-content h2 {
+  color: #684222;
+  font-family: 'Noto Serif Malayalam', serif;
+  margin-bottom: 15px;
+}
+
+.modal-content p {
+  line-height: 1.9;
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+  font-size: 25px;
+  border: none;
+  background: transparent;
+}
+
+@media(max-width: 900px) {
+  .book-grid, .author-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 7%;
+  }
+
+  .hero-image {
+    width: 230px;
+    height: 270px;
+  }
+
+  .book-grid, .author-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 45px 6%;
+  }
+}

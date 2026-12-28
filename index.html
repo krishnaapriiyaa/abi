@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>അക്ഷരലോകം | Malayalam Novels</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Malayalam:wght@400;500;600;700;800&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">അക്ഷരലോകം 📚</div>
+
+  <nav>
+    <a href="#home">ഹോം</a>
+    <a href="#books">നോവലുകൾ</a>
+    <a href="#authors">എഴുത്തുകാർ</a>
+    <a href="#about">ഞങ്ങളെക്കുറിച്ച്</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>വായനയുടെ പുതിയ ലോകത്തിലേക്ക് സ്വാഗതം!</h1>
+
+    <p>
+      മലയാള സാഹിത്യത്തിന്റെ മനോഹരമായ ലോകം.
+      പ്രിയപ്പെട്ട നോവലുകളും എഴുത്തുകാരും
+      വായനയുടെ പുതിയ അനുഭവങ്ങളും ഇവിടെ കണ്ടെത്താം.
+    </p>
+
+    <button onclick="document.getElementById('books').scrollIntoView()">
+      നോവലുകൾ കാണാം →
+    </button>
+  </div>
+
+  <img class="hero-image"
+    src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=700"
+    alt="Books and reading">
+</section>
+
+<section class="section" id="books">
+
+  <h2 class="section-title">📖 ജനപ്രിയ മലയാള നോവലുകൾ</h2>
+
+  <input
+    class="search-box"
+    id="search"
+    type="text"
+    placeholder="നോവലിന്റെ പേരോ എഴുത്തുകാരനെയോ തിരയൂ..."
+    oninput="displayBooks()"
+  >
+
+  <div class="categories">
+    <button class="active" onclick="filterBooks('All',this)">എല്ലാം</button>
+    <button onclick="filterBooks('Classic',this)">ക്ലാസിക്</button>
+    <button onclick="filterBooks('Historical',this)">ചരിത്രം</button>
+    <button onclick="filterBooks('Romance',this)">പ്രണയം</button>
+    <button onclick="filterBooks('Fiction',this)">ഫിക്ഷൻ</button>
+  </div>
+
+  <div class="book-grid" id="bookGrid"></div>
+
+</section>
+
+<section class="section authors" id="authors">
+
+  <h2 class="section-title">✍ പ്രശസ്ത മലയാള എഴുത്തുകാർ</h2>
+
+  <div class="author-grid">
+
+    <div class="author-card">
+      <h3>വൈക്കം മുഹമ്മദ് ബഷീർ</h3>
+      <p>മലയാള സാഹിത്യത്തിലെ അതുല്യ പ്രതിഭ</p>
+    </div>
+
+    <div class="author-card">
+      <h3>എം. ടി. വാസുദേവൻ നായർ</h3>
+      <p>മലയാളത്തിന്റെ പ്രിയപ്പെട്ട കഥാകാരൻ</p>
+    </div>
+
+    <div class="author-card">
+      <h3>തകഴി ശിവശങ്കരപ്പിള്ള</h3>
+      <p>മലയാള നോവൽ സാഹിത്യത്തിലെ മഹാനായ എഴുത്തുകാരൻ</p>
+    </div>
+
+    <div class="author-card">
+      <h3>ഒ. വി. വിജയൻ</h3>
+      <p>ആധുനിക മലയാള സാഹിത്യത്തിലെ ശ്രദ്ധേയനായ എഴുത്തുകാരൻ</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="quote" id="about">
+  <h2>
+    "വായന മനുഷ്യനെ പുതിയ ലോകങ്ങളിലേക്ക്
+    നയിക്കുന്ന ഒരു യാത്രയാണ്."
+  </h2>
+  <p>അക്ഷരലോകം – മലയാള വായനയുടെ സ്വന്തം ഇടം</p>
+</section>
+
+<footer>
+  <h2>അക്ഷരലോകം 📚</h2>
+  <p>മലയാള സാഹിത്യത്തെ സ്നേഹിക്കൂ. വായനയെ വളർത്തൂ.</p>
+  <p>© 2026 അക്ഷരലോകം. All Rights Reserved.</p>
+</footer>
+
+<div id="modal">
+  <div class="modal-content">
+    <button class="close" onclick="closeModal()">×</button>
+    <h2 id="modalTitle"></h2>
+    <p id="modalAuthor"></p>
+    <br>
+    <p id="modalDescription"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
